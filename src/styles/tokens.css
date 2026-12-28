@@ -1,0 +1,155 @@
+/* ==========================================================================
+   TaskFlow Design Tokens
+   Calm alabaster workspace paired with refined emerald-forest accents.
+   Full light & dark theme support via [data-theme="dark"] on <html>.
+   ========================================================================== */
+
+:root {
+  /* Fonts */
+  --font-display: 'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+
+  /* Brand Accent (Refined Emerald-Forest) */
+  --accent: #2d6a4f;
+  --accent-hover: #245740;
+  --accent-soft: #e9f3ee;
+  --accent-soft-hover: #d9ece2;
+  --accent-border: #bdd9c9;
+  --accent-text: #ffffff;
+
+  /* Neutral Surfaces */
+  --bg-canvas: #f6f7f8;
+  --bg-sidebar: #fcfcfd;
+  --bg-surface: #ffffff;
+  --bg-surface-hover: #f9fafb;
+  --bg-lane: #f0f2f4;
+  --bg-lane-drag: #e8f2ec;
+  --bg-input: #ffffff;
+  --bg-subtle: #eff1f4;
+
+  /* Borders */
+  --border-subtle: #e7eaee;
+  --border-default: #d7dce2;
+  --border-strong: #bfc7d1;
+
+  /* Ink / Text */
+  --text-primary: #141921;
+  --text-secondary: #4e5968;
+  --text-muted: #6c7785;
+  --text-faint: #8e98a5;
+
+  /* Semantic Status & Priority */
+  --priority-urgent-bg: #fef2f2;
+  --priority-urgent-text: #b42318;
+  --priority-urgent-dot: #dc2626;
+
+  --priority-high-bg: #fff7ed;
+  --priority-high-text: #b54708;
+  --priority-high-dot: #ea580c;
+
+  --priority-medium-bg: #eff6ff;
+  --priority-medium-text: #1d4ed8;
+  --priority-medium-dot: #2563eb;
+
+  --priority-low-bg: #f3f4f6;
+  --priority-low-text: #4b5563;
+  --priority-low-dot: #6b7280;
+
+  --status-todo: #64748b;
+  --status-in-progress: #2563eb;
+  --status-in-review: #b45309;
+  --status-done: #2d6a4f;
+
+  --danger: #c02626;
+  --danger-hover: #a11f1f;
+  --danger-soft: #fef2f2;
+  --warning: #b45309;
+  --warning-soft: #fffbeb;
+  --success: #2d6a4f;
+  --success-soft: #e9f3ee;
+
+  /* Elevation */
+  --shadow-xs: 0 1px 2px rgba(16, 24, 40, 0.04);
+  --shadow-sm: 0 1px 3px rgba(16, 24, 40, 0.06), 0 1px 2px rgba(16, 24, 40, 0.04);
+  --shadow-md: 0 8px 24px rgba(16, 24, 40, 0.08), 0 2px 6px rgba(16, 24, 40, 0.04);
+  --shadow-lg: 0 20px 44px rgba(16, 24, 40, 0.14), 0 4px 12px rgba(16, 24, 40, 0.06);
+  --overlay-bg: rgba(15, 23, 36, 0.42);
+
+  /* Radii */
+  --radius-xs: 5px;
+  --radius-sm: 7px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --radius-full: 9999px;
+
+  /* Layout Dimensions */
+  --sidebar-width: 244px;
+  --topbar-height: 62px;
+
+  /* Transitions */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --transition-fast: 150ms var(--ease-out);
+  --transition-base: 220ms var(--ease-out);
+}
+
+[data-theme='dark'] {
+  --accent: #52a37a;
+  --accent-hover: #62b389;
+  --accent-soft: rgba(82, 163, 122, 0.14);
+  --accent-soft-hover: rgba(82, 163, 122, 0.22);
+  --accent-border: rgba(82, 163, 122, 0.35);
+  --accent-text: #0b1410;
+
+  --bg-canvas: #0f1216;
+  --bg-sidebar: #14181e;
+  --bg-surface: #1a1f27;
+  --bg-surface-hover: #202630;
+  --bg-lane: #151920;
+  --bg-lane-drag: rgba(82, 163, 122, 0.12);
+  --bg-input: #14181e;
+  --bg-subtle: #232934;
+
+  --border-subtle: #252c36;
+  --border-default: #313a47;
+  --border-strong: #414d5e;
+
+  --text-primary: #f1f4f8;
+  --text-secondary: #b1bac7;
+  --text-muted: #8490a0;
+  --text-faint: #626d7c;
+
+  --priority-urgent-bg: rgba(239, 68, 68, 0.15);
+  --priority-urgent-text: #fca5a5;
+  --priority-urgent-dot: #f87171;
+
+  --priority-high-bg: rgba(249, 115, 22, 0.15);
+  --priority-high-text: #fdba74;
+  --priority-high-dot: #fb923c;
+
+  --priority-medium-bg: rgba(59, 130, 246, 0.15);
+  --priority-medium-text: #93c5fd;
+  --priority-medium-dot: #60a5fa;
+
+  --priority-low-bg: rgba(148, 163, 184, 0.14);
+  --priority-low-text: #cbd5e1;
+  --priority-low-dot: #94a3b8;
+
+  --status-todo: #94a3b8;
+  --status-in-progress: #60a5fa;
+  --status-in-review: #fbbf24;
+  --status-done: #52a37a;
+
+  --danger: #f87171;
+  --danger-hover: #fca5a5;
+  --danger-soft: rgba(239, 68, 68, 0.14);
+  --warning: #fbbf24;
+  --warning-soft: rgba(251, 191, 36, 0.14);
+  --success: #52a37a;
+  --success-soft: rgba(82, 163, 122, 0.14);
+
+  --shadow-xs: 0 1px 2px rgba(0, 0, 0, 0.25);
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.32), 0 1px 2px rgba(0, 0, 0, 0.24);
+  --shadow-md: 0 10px 28px rgba(0, 0, 0, 0.42);
+  --shadow-lg: 0 24px 52px rgba(0, 0, 0, 0.56);
+  --overlay-bg: rgba(4, 7, 11, 0.68);
+}
