@@ -44,7 +44,7 @@ export default function Sidebar({
       <aside className={`sidebar${isOpen ? ' is-open' : ''}`} aria-label="Workspace navigation">
         <div className="sidebar-brand">
           <div className="brand-mark-wrap">
-            <img src="/favicon.svg" alt="" className="brand-logo" width="28" height="28" />
+            <img src="./favicon.svg" alt="" className="brand-logo" width="28" height="28" />
             <div>
               <div className="brand-name">TaskFlow</div>
               <div className="brand-sub">Project Workspace</div>

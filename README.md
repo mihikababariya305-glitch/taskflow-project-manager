@@ -2,7 +2,7 @@
 
 A responsive, modern **Task & Project Management Web Application** built with **React**, **Vite**, and **Vanilla CSS**. Designed for fast day-to-day project tracking with clean visual hierarchy, accessible keyboard navigation, and client-side persistence via `localStorage`.
 
-> Live Demo URL will be added below after Vercel deployment.
+> **Live Demo**: [https://mihikababariya305-glitch.github.io/taskflow-project-manager/](https://mihikababariya305-glitch.github.io/taskflow-project-manager/)
 
 ## Features
 
